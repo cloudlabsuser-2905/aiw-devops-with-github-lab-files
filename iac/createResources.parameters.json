@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "env": {
+      "value": "2142869"
+    },
+    "sqlPassword": {
+      "value": "dqqz19QUB*1P"
+    },
+    "aksLinuxAdminUsername": {
+      "value": "localadmin"
+    }
+  }
+}
